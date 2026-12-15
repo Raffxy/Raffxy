@@ -1,6 +1,6 @@
-<!-- ANIMATED HEADER BANNER -->
+<!-- ANIMATED HEADER BANNER (FIXED: tanpa karakter &) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:8b5cf6&height=210&section=header&text=Rafie%20Ghaus%20Prasetyo&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20%26%20Mobile%20Developer%20%7C%20Informatics%20Student&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:8b5cf6&height=210&section=header&text=Rafie%20Ghaus%20Prasetyo&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20and%20Mobile%20Developer%20%7C%20Informatics%20Student&descAlignY=60&descSize=16" width="100%" />
 </div>
 
 <!-- ANIMATED TYPING INTRO -->
@@ -83,10 +83,10 @@ const rafie = {
 
 <div align="center">
   <a href="https://github.com/Raffxy/LifeNeast">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Raffxy&repo=LifeNeast&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=8b5cf6" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Raffxy&repo=LifeNeast&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=8b5cf6" />
   </a>
   <a href="https://github.com/Raffxy/HRISSystem">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Raffxy&repo=HRISSystem&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=8b5cf6" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Raffxy&repo=HRISSystem&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=8b5cf6" />
   </a>
 </div>
 
@@ -95,8 +95,8 @@ const rafie = {
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Raffxy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=8b5cf6&text_color=c9d1d9" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raffxy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=Raffxy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=8b5cf6&text_color=c9d1d9" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Raffxy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" />
 </div>
 
 <br/>
@@ -107,11 +107,14 @@ const rafie = {
 
 <br/>
 
+<!-- ACTIVITY GRAPH (FIXED: migrasi domain Cloudflare Workers) -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Raffxy&bg_color=0d1117&color=38bdf8&line=8b5cf6&point=ffffff&area=true&hide_border=true" width="95%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Raffxy&bg_color=0d1117&color=38bdf8&line=8b5cf6&point=ffffff&area=true&hide_border=true" width="95%" />
 </div>
 
-<!-- OPSIONAL: Hapus tanda komentar di bawah jika sudah mengaktifkan GitHub Action Snake -->
+<br/>
+
+<!-- CONTRIBUTION SNAKE -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Raffxy/Raffxy/output/github-contribution-grid-snake-dark.svg" />
@@ -119,7 +122,6 @@ const rafie = {
     <img alt="github-snake" src="https://raw.githubusercontent.com/Raffxy/Raffxy/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
-
 
 <!-- ANIMATED FOOTER -->
 <div align="center">
