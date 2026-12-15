@@ -112,7 +112,6 @@ const rafie = {
 </div>
 
 <!-- OPSIONAL: Hapus tanda komentar di bawah jika sudah mengaktifkan GitHub Action Snake -->
-<!--
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Raffxy/Raffxy/output/github-contribution-grid-snake-dark.svg" />
@@ -120,7 +119,7 @@ const rafie = {
     <img alt="github-snake" src="https://raw.githubusercontent.com/Raffxy/Raffxy/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
--->
+
 
 <!-- ANIMATED FOOTER -->
 <div align="center">
