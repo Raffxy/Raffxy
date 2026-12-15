@@ -45,7 +45,7 @@ const rafie = {
 };
 ```
 
-- 🔭 Sedang aktif mengembangkan **LifeNeast** (aplikasi manajemen finansial, habit, jurnal, dan tugas) serta platform web *e-learning*.
+- 🔭 Sedang belajar mengembangkan aplikasi yang berguna untuk sehari hari
 - 🌱 Mendalami integrasi **AI Workflows (MCP)**, arsitektur aplikasi *scalable*, dan automasi kreatif.
 - 🤝 Terbuka untuk kolaborasi proyek **Web, Mobile (React Native/Expo), maupun riset teknologi**.
 
