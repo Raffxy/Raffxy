@@ -15,13 +15,13 @@
   <a href="https://linkedin.com/in/USERNAME-LINKEDIN">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://USERNAME.netlify.app">
+  <a href="https://fiex.my.id">
     <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
   </a>
-  <a href="mailto:emailkamu@gmail.com">
+  <a href="mailto:rafieghaus031@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://instagram.com/USERNAME-IG">
+  <a href="https://instagram.com/rxffixq._">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <br/><br/>
